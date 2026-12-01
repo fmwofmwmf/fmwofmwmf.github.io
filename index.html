@@ -1,58 +1,130 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Tian Ye Xu</title>
+  <meta name="description" content="Personal website of Alex Tian Ye Xu, an undergraduate at the University of Toronto working on machine learning and computer graphics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #fff;
+      color: #222;
+      font-family: 'Lato', Verdana, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    a { color: #1772d0; text-decoration: none; }
+    a:hover, a:focus { color: #f09228; }
+    .page { max-width: 820px; margin: 0 auto; padding: 32px 20px 24px; }
+
+    /* Header */
+    .intro { display: flex; gap: 32px; align-items: center; }
+    .intro-text { flex: 1 1 63%; }
+    .intro-photo { flex: 0 0 37%; text-align: center; }
+    .name { font-size: 32px; font-weight: 400; text-align: center; margin: 0 0 16px; }
+    .intro-text p { margin: 0 0 14px; }
+    .links { text-align: center; margin-top: 8px; }
+    .links a { margin: 0 2px; }
+    .photo {
+      width: 100%; max-width: 260px; aspect-ratio: 1 / 1;
+      border-radius: 50%; object-fit: cover;
+      background: #e9edf1; display: inline-flex;
+      align-items: center; justify-content: center;
+      color: #8a96a3; font-size: 14px;
+    }
+
+    /* Sections */
+    h2 { font-size: 22px; font-weight: 400; margin: 40px 0 8px; }
+    .section-intro { margin: 0 0 12px; }
+    .item { display: flex; gap: 24px; padding: 18px 0; align-items: center; }
+    .item.highlight { background: #ffffd0; padding: 18px 12px; margin: 0 -12px; }
+    .thumb {
+      flex: 0 0 160px; height: 120px; border-radius: 4px;
+      background: #eef1f4; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+      color: #9aa5b1; font-size: 13px;
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .item-body { flex: 1; }
+    .item-title { font-size: 16px; font-weight: 700; }
+    .item-meta { font-style: italic; color: #555; }
+    .item-links { margin: 2px 0 6px; }
+    .item-body p { margin: 0; }
+
+    .list { padding-left: 20px; margin: 0; }
+    .list li { margin-bottom: 6px; }
+
+    footer { text-align: right; font-size: 13px; color: #888; margin-top: 48px; }
+
+    @media (max-width: 640px) {
+      .intro { flex-direction: column-reverse; gap: 16px; }
+      .intro-photo { flex-basis: auto; }
+      .photo { max-width: 180px; }
+      .item { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .thumb { flex-basis: auto; width: 100%; height: 180px; }
+    }
+  </style>
+</head>
 <body>
-    <head>
-        <link rel="stylesheet" href="stylr.css">
-    </head>
+  <main class="page">
 
-    <title>fmwofmwmf</title>
+    <section class="intro">
+      <div class="intro-text">
+        <h1 class="name">Alex Tian Ye Xu</h1>
+        <p>
+          I'm an undergraduate studying mathematics and computer science at the <a href="https://www.utoronto.ca/">University of Toronto</a>,
+          where I work on machine learning and computer graphics.
+        </p>
+        <p>
+          I'm interested in representation learning, inductive bias, and learning the behavior of physical systems.
+        </p>
+        <p class="links">
+          <a href="mailto:aty.xu@mail.utoronto.ca">Email</a> &nbsp;/&nbsp;
+          <a href="cv.pdf">CV</a> &nbsp;/&nbsp;
+          <a href="https://github.com/fmwofmwmf">GitHub</a>
+        </p>
+      </div>
+      <div class="intro-photo">
+        <!-- Replace with: <img class="photo" src="images/profile.jpg" alt="Alex Tian Ye Xu"> -->
+        <svg class="photo" viewBox="0 0 200 200" role="img" aria-label="Smiley face">
+          <circle cx="100" cy="100" r="100" fill="#ffd54a"/>
+          <circle cx="70" cy="80" r="11" fill="#3a3a3a"/>
+          <circle cx="130" cy="80" r="11" fill="#3a3a3a"/>
+          <path d="M58 118 Q100 162 142 118" fill="none" stroke="#3a3a3a" stroke-width="9" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
 
-<div id="top">
-    <canvas id="myCanvas" width="400" height="500"
-    style="border:1px solid #d3d3d3;">\
-    </canvas>
-    <div id="center">
-    <center>
-        <h0>fmwofmwmf's website</h0>
-        <h1>Welcome to my website!</h1>
-        <hr>
-        <p>About - Featured - Blog - Projects - <span id='resume' onclick="
-            const a = document.getElementById('resume')
-            a.innerHTML=a.innerHTML=='Resume'?'Pause':'Resume';
-            ">Resume</span> - Archive - Contact</p>
-        
-        <div style="margin: 30vh 0px 0px 0px;">
-            <h2>About</h2>
-            there is code here some times
-        </div>
-        <div style="margin: 5vh 0px 0px 0px;">
-            <h2>Featured</h2>
-            <a href="/frogame/html.html">frogame</a>: new game just dropped
-            <a href="/amongame">amongame</a>: A tutorial on the minimal
-        </div>
-        <div style="margin: 5vh 0px 0px 0px;">
-            <h2>Blog</h2>
-            <img src="https://www.wildlondon.org.uk/sites/default/files/styles/node_hero_default/public/2019-06/RS154_Farm%20Bog%20%28credit%20Andrew%20Harding%29_0.jpg?h=4e026002&itok=Ybi-utd-"><br>
-        </div>
-        <div style="margin: 5vh 0px 0px 0px;">
-            <h2>Projects</h2>
-            see featured
-        </div>
-        <div style="margin: 5vh 0px 0px 0px;">
-            <h2>Archive</h2>
-            <a href="/joke">joke</a>: A critique on the absentminded<br>
-            <a href="/fortnite">dance</a>: Society<br>
-            <a href="/game/game.html">number goes up</a>: A commentary on the state of economics
-        </div>
-        <div style="margin: 5vh 0px 0px 0px;">
-            <h2>Contact</h2>
-            github link (left as an exercise)
-        </div>
-    </center>
+    <h2>Projects</h2>
+    <p class="section-intro">A selection of things I've built.</p>
+
+    <div class="item highlight">
+      <div class="thumb">Image</div>
+      <div class="item-body">
+        <div class="item-title">ML Breast Cancer Detection</div>
+        <div class="item-meta">UTMIST &middot; Python, Vision Transformers, ResNet, Grad-CAM</div>
+        <p>An ensemble of Vision Transformer and ResNet models for classifying breast ultrasound scans, with Grad-CAM visualizations for interpretability.</p>
+      </div>
     </div>
-</div>
 
-<script type="text/javascript" src="/shapes/amogus.js"></script>
-<script src="scriptt.js"></script> 
+    <h2>Experience</h2>
+    <ul class="list">
+      <li><strong>Undergraduate Researcher</strong>, <a href="https://www.dgp.toronto.edu/">Dynamic Graphics Project Lab</a>, University of Toronto &mdash; <span class="item-meta">Nov 2025&ndash;present</span></li>
+      <li><strong>Undergraduate Research with Prof. Steve Engels</strong>, KITE Lab, University Health Network &mdash; <span class="item-meta">May&ndash;Aug 2025</span></li>
+      <li><strong>Undergraduate Research with Prof. Karan Singh</strong>, University of Toronto &mdash; <span class="item-meta">Jan&ndash;Apr 2025</span></li>
+    </ul>
+
+    <h2>Education</h2>
+    <ul class="list">
+      <li><strong>Honours B.Sc., Computer Science Major &amp; Mathematics Major</strong>, University of Toronto &mdash; <span class="item-meta">Expected 2027</span></li>
+    </ul>
+
+    <footer>
+      Layout adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's website template</a>.
+    </footer>
+  </main>
 </body>
 </html>
