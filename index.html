@@ -42,12 +42,12 @@
     .item { display: flex; gap: 24px; padding: 18px 0; align-items: center; }
     .item.highlight { background: #ffffd0; padding: 18px 12px; margin: 0 -12px; }
     .thumb {
-      flex: 0 0 160px; height: 120px; border-radius: 4px;
-      background: #eef1f4; overflow: hidden;
+      flex: 0 0 160px; height: 160px; border-radius: 4px;
+      background: #fff; overflow: hidden;
       display: flex; align-items: center; justify-content: center;
       color: #9aa5b1; font-size: 13px;
     }
-    .thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .thumb img { width: 100%; height: 100%; object-fit: contain; }
     .item-body { flex: 1; }
     .item-title { font-size: 16px; font-weight: 700; }
     .item-meta { font-style: italic; color: #555; }
@@ -102,11 +102,12 @@
     <p class="section-intro">A selection of things I've built.</p>
 
     <div class="item highlight">
-      <div class="thumb">Image</div>
+      <a class="thumb" href="mechanisms.html"><img src="mechanism.png" alt="Rendered bevel-gear mechanism"></a>
       <div class="item-body">
-        <div class="item-title">ML Breast Cancer Detection</div>
-        <div class="item-meta">UTMIST &middot; Python, Vision Transformers, ResNet, Grad-CAM</div>
-        <p>An ensemble of Vision Transformer and ResNet models for classifying breast ultrasound scans, with Grad-CAM visualizations for interpretability.</p>
+        <div class="item-title"><a href="mechanisms.html">Topology-Aware Neural Reduced-Order Simulation of Mechanisms</a></div>
+        <div class="item-meta">with Zhechang Wang, Eitan Grinspun, and David I.W. Levin &middot; Dynamic Graphics Project Lab &middot; in progress</div>
+        <div class="item-links"><a href="mechanisms.html">project page</a></div>
+        <p>A learned reduced-order simulator that discovers a mechanism's intrinsic configuration manifold as an atlas of overlapping learned charts, without priors, giving O(1) per-step runtime with respect to the ambient dimension.</p>
       </div>
     </div>
 
